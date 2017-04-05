@@ -30,3 +30,9 @@ mkdir source
 cd source
 touch index.html app.js main.js
 </code> <br/>
+In .babelrc add the following : 
+<code>
+{
+ "presets": [  "es2015",  "react" ]
+}
+</code>
