@@ -2,7 +2,9 @@
 Environment set up with React, Babel, and webpack.
 
 First, create a folder and cd into it. Then run yarn init:
+<code>
 yarn init 
+</code>
 Then answers the questions.
 
 add a gitignore and git init and git add and git commit -m "first commit"
