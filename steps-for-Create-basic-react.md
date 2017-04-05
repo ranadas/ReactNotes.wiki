@@ -7,7 +7,10 @@ yarn init
 </code>
 Then answers the questions.
 
-add a gitignore and git init and git add and git commit -m "first commit"
+
+<code>
+touch .gitignore && git init && git add . && git commit -m "first commit"
+</code> <br/>
 
 Add dependencies: 
 <code>
