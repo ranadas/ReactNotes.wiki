@@ -25,8 +25,8 @@ touch .babelrc webpack.config.js
 </code> <br/>
 
 Next, let’s create a folder for our code. We’ll call this folder source:
-<code>
-mkdir source
+<code><br/>
+mkdir source  
 cd source
 touch index.html app.js main.js
 </code> <br/>
