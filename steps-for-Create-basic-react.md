@@ -36,3 +36,5 @@ In .babelrc add the following :
  "presets": [  "es2015",  "react" ]
 }
 </code>
+
+from https://medium.com/@dabit3/beginner-s-guide-to-react-router-53094349669
