@@ -5,7 +5,7 @@ First, create a folder and cd into it. Then run yarn init:
 <code>
 yarn init 
 </code>
-Then answers the questions.
+Then answer the questions.
 
 
 <code>
@@ -22,4 +22,11 @@ yarn add  webpack webpack-dev-server babel-core babel-loader babel-preset-es2015
 
 <code>
 touch .babelrc webpack.config.js
+</code> <br/>
+
+Next, let’s create a folder for our code. We’ll call this folder source:
+<code>
+mkdir source
+cd source
+touch index.html app.js main.js
 </code> <br/>
