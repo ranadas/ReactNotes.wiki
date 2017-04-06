@@ -6,7 +6,7 @@ at root folder:
 npm install eslint eslint-loader  --save-dev
 ```
 Now you can use the loader in your Webpack configuration. 
-```json
+```js
 module: {
   loaders: [
         { test: /\.js$/, loader: ['babel-loader', 'eslint-loader'], exclude: /node_modules/ },
