@@ -5,7 +5,7 @@ at root folder:
 ```bash
 npm install eslint eslint-loader  --save-dev
 ```
-Now you can use the loader in your Webpack configuration. 
+Now you can use the loader in your Webpack configuration (webpack.config.js). 
 ```js
 module: {
   loaders: [
