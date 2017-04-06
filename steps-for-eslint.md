@@ -16,7 +16,8 @@ module: {
 This is fail build. so add 
 <code>
 touch .eslintrc
-
+</code> </br>
+<code>
 {
   "rules": {
   }
