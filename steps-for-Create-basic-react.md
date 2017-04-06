@@ -7,22 +7,19 @@ yarn init
 </code>
 Then answer the questions.
 
-
-<code>
+```bash
 touch .gitignore && git init && git add . && git commit -m "first commit"
-</code> <br/>
+```
 
 Add dependencies: 
-<code>
+```bash
 yarn add react react-dom react-router
-</code> <br/>
-<code>
-yarn add  webpack webpack-dev-server babel-core babel-loader babel-preset-es2015 babel-preset-react --dev
-</code> <br/>
 
-<code>
+yarn add  webpack webpack-dev-server babel-core babel-loader babel-preset-es2015 babel-preset-react --dev
+
+
 touch .babelrc webpack.config.js
-</code> <br/>
+```
 
 Next, let’s create a folder for our code. We’ll call this folder source:
 <code><br/>
