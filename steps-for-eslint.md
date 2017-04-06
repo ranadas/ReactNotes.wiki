@@ -14,9 +14,9 @@ module: {
 }
 </code>
 This is fail build. so add 
-<code>
+```bash
 touch .eslintrc
-</code> </br>
+```
 <code>
 {
   "rules": {
