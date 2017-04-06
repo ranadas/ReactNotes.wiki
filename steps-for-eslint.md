@@ -17,9 +17,9 @@ This is fail build. so add
 ```bash
 touch .eslintrc
 ```
-<code>
+```json
 {
   "rules": {
   }
 }
-</code>
+```
